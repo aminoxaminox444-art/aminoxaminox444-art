@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".55" stop-color="#101b3d"/><stop offset="1" stop-color="#061d32"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00e5ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#3b82f6" stroke-opacity=".13"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/><rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+<path d="M0 290L250 220 440 290 660 180 890 255 1200 130" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".45"/>
+<g transform="translate(860 55)" filter="url(#glow)" stroke="url(#neon)" stroke-width="3" fill="#07162b">
+ <path d="M110 0L220 62 110 125 0 62Z" fill="#122b49"/><path d="M0 62L110 125V250L0 187Z" fill="#0b203a"/><path d="M220 62L110 125V250L220 187Z" fill="#102c4b"/>
+ <path d="M110 0V125M0 62L110 125 220 62M110 125V250" fill="none" opacity=".8"/>
+ <path d="M35 80L110 122 185 80M35 170L110 212 185 170" fill="none" opacity=".45"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="82" y="145" font-size="24" letter-spacing="8" fill="#67e8f9">DIGITAL DEVELOPMENT</text>
+ <text x="75" y="225" font-size="92" font-weight="800" letter-spacing="5" fill="#fff">BORZ</text>
+ <text x="83" y="273" font-size="23" letter-spacing="4" fill="#cbd5e1">AMINE BORZ  /  CODE • LEARN • BUILD</text>
+ <path d="M84 300H510" stroke="url(#neon)" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>
