@@ -10,58 +10,72 @@
 
 </div>
 
+<div align="center">
+
+### ⚡ THE SHINOBI BEHIND THE SCREEN
+
+**Digital Development Student · Cybersecurity Learner · Morocco**
+
+[GitHub](https://github.com/aminoxaminox444-art)　•　[Portfolio](https://github.com/aminoxaminox444-art/amine-borz-portfolio)
+
+</div>
+
 ---
 
-## 🔴 SHINOBI PROFILE
+## 🥷 SHINOBI PROFILE
 
-I'm **Amine Borz** — a Digital Development student who loves programming, cybersecurity and the Naruto universe.
+I'm **Amine Borz** — a Digital Development student inspired by the Naruto universe, programming and ethical cybersecurity.
 
-> “Master the code. Protect the network.”
+> *“Master the code. Protect the network.”*
 
-- 🥷 **Shinobi path:** Digital Development
-- 👁️ **Sharingan focus:** Problem solving, logic and debugging
-- 🛡️ **Mission:** Learn cybersecurity ethically and build useful projects
+- 👁️ **Mindset:** Observe · Analyse · Learn · Improve
+- 🛡️ **Mission:** Build useful projects and learn security responsibly
 - 🌍 **Village:** Morocco
 
 ## ⚔️ CYBER ARSENAL
 
 <div align="center">
 
-| Ninja Art | Tools & Skills |
-|---|---|
-| 🐍 Code Style | Python · JavaScript · PHP |
-| 🕸️ Web Jutsu | HTML · CSS · Bootstrap · React |
-| 🗄️ Data Scrolls | SQL · MySQL · JSON · CSV |
-| 🐧 Hidden Village | Linux · Kali Linux · Windows |
-| 🔧 Ninja Tools | Git · GitHub · VS Code · XAMPP |
-| 🛡️ Cyber Training | Networking · Linux basics · Ethical security labs |
+<img src="https://raw.githubusercontent.com/aminoxaminox444-art/aminoxaminox444-art/main/assets/borz-cyber-arsenal.svg" width="100%" alt="BORZ cyber ninja arsenal"/>
 
 </div>
 
-## 🩸 MISSIONS / PROJECTS
-
-- 🚗 [**Car Rental**](https://github.com/aminoxaminox444-art/car-rental) — Web development mission
-- 🧠 [**Nexus AI Foundation**](https://github.com/aminoxaminox444-art/nexus-ai-foundation) — AI project foundation
-- 🌐 [**Amine Borz Portfolio**](https://github.com/aminoxaminox444-art/amine-borz-portfolio) — Personal portfolio
-- 🧪 [**Test Git**](https://github.com/aminoxaminox444-art/test-git) — Git practice
-
-## 🧿 TRAINING ARC
-
-```text
-[████████░░] HTML / CSS / Bootstrap
-[███████░░░] Python / PHP / SQL
-[██████░░░░] Git / Linux
-[███░░░░░░░] Cybersecurity fundamentals
-```
-
-*Progress is ongoing — these bars are visual learning goals, not measured statistics.*
-
-## 🌑 THE SHINOBI CODE
-
-**LEARN** → **CODE** → **TEST** → **SECURE** → **REPEAT**
+## 🔥 ACTIVE MISSIONS
 
 <div align="center">
 
-**BORZ // NEVER STOP EVOLVING**
+<img src="https://raw.githubusercontent.com/aminoxaminox444-art/aminoxaminox444-art/main/assets/borz-missions.svg" width="100%" alt="BORZ featured project missions"/>
+
+</div>
+
+| Mission | Objective |
+|---|---|
+| 🚗 [Car Rental](https://github.com/aminoxaminox444-art/car-rental) | Web development project |
+| 🧠 [Nexus AI Foundation](https://github.com/aminoxaminox444-art/nexus-ai-foundation) | AI project foundation |
+| 🌐 [Amine Borz Portfolio](https://github.com/aminoxaminox444-art/amine-borz-portfolio) | Personal portfolio |
+| 🧪 [Test Git](https://github.com/aminoxaminox444-art/test-git) | Git practice |
+
+## 🧿 TRAINING ARC
+
+<div align="center">
+
+| Path | Skills |
+|---|---|
+| 🐍 Code Style | Python · PHP · JavaScript |
+| 🌐 Web Jutsu | HTML · CSS · Bootstrap · React |
+| 🗄️ Data Scrolls | SQL · MySQL · JSON · CSV |
+| 🐧 Hidden Village | Linux · Kali Linux · Windows |
+| 🔧 Ninja Tools | Git · GitHub · VS Code · XAMPP |
+| 🛡️ Security Path | Networking basics · Ethical security labs |
+
+</div>
+
+## 🌑 THE SHINOBI CODE
+
+<div align="center">
+
+**LEARN**　→　**CODE**　→　**TEST**　→　**SECURE**　→　**REPEAT**
+
+### 🔴 BORZ // NEVER STOP EVOLVING
 
 </div>
