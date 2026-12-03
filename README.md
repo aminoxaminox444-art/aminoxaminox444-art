@@ -19,9 +19,7 @@
 
 <img src="https://raw.githubusercontent.com/aminoxaminox444-art/aminoxaminox444-art/main/assets/borz-3d-universe.svg" width="100%" alt="BORZ cyber ninja 3D visual"/>
 
-### <span>⚡ AMINE BORZ · MOROCCO · DIGITAL DEVELOPMENT</span>
-
-I build through real projects, explore how systems work, and learn how to protect them. My path connects **web development, programming, Linux, networking, and ethical cybersecurity**.
+<img src="assets/profile-intro.svg" width="100%" alt="Amine Borz introduction in neon cyberpunk style"/>
 
 </div>
 
@@ -51,18 +49,10 @@ I build through real projects, explore how systems work, and learn how to protec
 
 <div align="center">
 
-<a href="https://github.com/aminoxaminox444-art/amine-borz-portfolio">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=aminoxaminox444-art&repo=amine-borz-portfolio&theme=tokyonight&hide_border=true&bg_color=090B14&title_color=FF3D63&icon_color=A855F7" width="49%" alt="Amine Borz Portfolio repository card"/>
-</a>
-<a href="https://github.com/aminoxaminox444-art/car-rental">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=aminoxaminox444-art&repo=car-rental&theme=tokyonight&hide_border=true&bg_color=090B14&title_color=FF3D63&icon_color=A855F7" width="49%" alt="Car Rental repository card"/>
-</a>
-<a href="https://github.com/aminoxaminox444-art/test-git">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=aminoxaminox444-art&repo=test-git&theme=tokyonight&hide_border=true&bg_color=090B14&title_color=FF3D63&icon_color=A855F7" width="49%" alt="Git training repository card"/>
-</a>
-<a href="https://github.com/aminoxaminox444-art/borz-ios-test">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=aminoxaminox444-art&repo=borz-ios-test&theme=tokyonight&hide_border=true&bg_color=090B14&title_color=FF3D63&icon_color=A855F7" width="49%" alt="Borz iOS test repository card"/>
-</a>
+<a href="https://github.com/aminoxaminox444-art/amine-borz-portfolio"><img src="assets/project-portfolio.svg" width="49%" alt="Amine Borz Portfolio project card"/></a>
+<a href="https://github.com/aminoxaminox444-art/car-rental"><img src="assets/project-car-rental.svg" width="49%" alt="Car Rental project card"/></a>
+<a href="https://github.com/aminoxaminox444-art/test-git"><img src="assets/project-git.svg" width="49%" alt="Git Training project card"/></a>
+<a href="https://github.com/aminoxaminox444-art/borz-ios-test"><img src="assets/project-ios.svg" width="49%" alt="Borz iOS Test project card"/></a>
 
 </div>
 
@@ -107,8 +97,6 @@ I build through real projects, explore how systems work, and learn how to protec
 
 <sub>Build complete applications · Strengthen database and programming skills · Practice Linux in isolated labs · Learn security only in authorized environments</sub>
 
----
-
-### <span>⛩️ BORZ // CODE WITH DISCIPLINE · BUILD WITH PURPOSE · SECURE BY DESIGN</span>
+<img src="assets/profile-footer.svg" width="100%" alt="BORZ neon cyberpunk motto"/>
 
 </div>
