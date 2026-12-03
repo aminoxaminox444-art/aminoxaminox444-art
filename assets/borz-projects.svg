@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+<defs><linearGradient id="p" x2="1" y2="1"><stop stop-color="#070b18"/><stop offset="1" stop-color="#13264a"/></linearGradient><linearGradient id="q"><stop stop-color="#00d9ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+<rect width="1200" height="230" rx="24" fill="url(#p)" stroke="#164e63"/>
+<g font-family="Arial" fill="#e2e8f0"><text x="55" y="58" font-size="22" letter-spacing="6" fill="#67e8f9">SELECTED WORK</text>
+<rect x="55" y="88" width="515" height="105" rx="15" fill="#0b1830" stroke="url(#q)" stroke-width="2"/><text x="85" y="132" font-size="27" font-weight="700">01 / AMINE BORZ PORTFOLIO</text><text x="85" y="166" font-size="17" fill="#94a3b8">Personal developer website</text>
+<rect x="630" y="88" width="515" height="105" rx="15" fill="#0b1830" stroke="url(#q)" stroke-width="2"/><text x="660" y="132" font-size="27" font-weight="700">02 / CAR RENTAL</text><text x="660" y="166" font-size="17" fill="#94a3b8">Web application project</text></g></svg>
