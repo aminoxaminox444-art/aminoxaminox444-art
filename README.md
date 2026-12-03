@@ -1,54 +1,67 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aminoxaminox444-art/aminoxaminox444-art/main/assets/borz-banner.svg" width="100%" alt="BORZ neon 3D banner"/>
+<img src="https://raw.githubusercontent.com/aminoxaminox444-art/aminoxaminox444-art/main/assets/borz-uchiha-cyber.svg" width="100%" alt="BORZ Uchiha Cyber Security banner"/>
 
-### DIGITAL DEVELOPMENT STUDENT · MOROCCO
+# BORZ // UCHIHA CYBER DIVISION
 
-**Web Development · Python · PHP · SQL · Git**
+**Digital Development Student · Cybersecurity Learner · Morocco**
 
-[![GitHub](https://img.shields.io/badge/GitHub-BORZ-0b1020?style=for-the-badge&logo=github&logoColor=00d9ff)](https://github.com/aminoxaminox444-art)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0b1020?style=for-the-badge&logo=vercel&logoColor=00d9ff)](https://github.com/aminoxaminox444-art/amine-borz-portfolio)
+[GitHub](https://github.com/aminoxaminox444-art) · [Portfolio](https://github.com/aminoxaminox444-art/amine-borz-portfolio)
 
 </div>
 
 ---
 
-## ◈ ABOUT ME
+## 🔴 SHINOBI PROFILE
 
-I'm **Amine Borz**, a Digital Development student from Morocco. I enjoy learning how technology works and turning what I learn into practical projects.
+I'm **Amine Borz** — a Digital Development student who loves programming, cybersecurity and the Naruto universe.
 
-- 💻 Building and improving web projects
-- 🌐 Learning HTML, CSS, JavaScript and Bootstrap
-- 🐍 Practising Python, PHP and SQL / MySQL
-- ⚙️ Using Git, GitHub and development tools
-- 🎯 Learn → Build → Test → Improve
+> “Master the code. Protect the network.”
 
-## ◈ TECH ARSENAL
+- 🥷 **Shinobi path:** Digital Development
+- 👁️ **Sharingan focus:** Problem solving, logic and debugging
+- 🛡️ **Mission:** Learn cybersecurity ethically and build useful projects
+- 🌍 **Village:** Morocco
+
+## ⚔️ CYBER ARSENAL
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/aminoxaminox444-art/aminoxaminox444-art/main/assets/borz-tech.svg" width="100%" alt="BORZ technology stack graphic"/>
+
+| Ninja Art | Tools & Skills |
+|---|---|
+| 🐍 Code Style | Python · JavaScript · PHP |
+| 🕸️ Web Jutsu | HTML · CSS · Bootstrap · React |
+| 🗄️ Data Scrolls | SQL · MySQL · JSON · CSV |
+| 🐧 Hidden Village | Linux · Kali Linux · Windows |
+| 🔧 Ninja Tools | Git · GitHub · VS Code · XAMPP |
+| 🛡️ Cyber Training | Networking · Linux basics · Ethical security labs |
+
 </div>
 
-## ◈ FEATURED PROJECTS
+## 🩸 MISSIONS / PROJECTS
+
+- 🚗 [**Car Rental**](https://github.com/aminoxaminox444-art/car-rental) — Web development mission
+- 🧠 [**Nexus AI Foundation**](https://github.com/aminoxaminox444-art/nexus-ai-foundation) — AI project foundation
+- 🌐 [**Amine Borz Portfolio**](https://github.com/aminoxaminox444-art/amine-borz-portfolio) — Personal portfolio
+- 🧪 [**Test Git**](https://github.com/aminoxaminox444-art/test-git) — Git practice
+
+## 🧿 TRAINING ARC
+
+```text
+[████████░░] HTML / CSS / Bootstrap
+[███████░░░] Python / PHP / SQL
+[██████░░░░] Git / Linux
+[███░░░░░░░] Cybersecurity fundamentals
+```
+
+*Progress is ongoing — these bars are visual learning goals, not measured statistics.*
+
+## 🌑 THE SHINOBI CODE
+
+**LEARN** → **CODE** → **TEST** → **SECURE** → **REPEAT**
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/aminoxaminox444-art/aminoxaminox444-art/main/assets/borz-projects.svg" width="100%" alt="BORZ featured projects graphic"/>
-</div>
 
-- 🚀 [**Amine Borz Portfolio**](https://github.com/aminoxaminox444-art/amine-borz-portfolio) — Personal portfolio website.
-- 🚗 [**Car Rental**](https://github.com/aminoxaminox444-art/car-rental) — Car rental website project.
-- 🧪 [**Test Git**](https://github.com/aminoxaminox444-art/test-git) — Git practice repository.
-
-## ◈ GITHUB ACTIVITY
-
-The contribution calendar below is provided directly by GitHub, so it does not depend on external statistics image services.
-
----
-
-<div align="center">
-
-[![Explore repositories](https://img.shields.io/badge/EXPLORE-MY_REPOSITORIES-101b3d?style=for-the-badge&logo=github&logoColor=00d9ff)](https://github.com/aminoxaminox444-art?tab=repositories)
-
-**CODE · LEARN · BUILD · REPEAT**
+**BORZ // NEVER STOP EVOLVING**
 
 </div>
